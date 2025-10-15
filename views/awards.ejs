@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Awards List</title>
+  </head>
+  <body style="text-align: center; font-family: Arial">
+    <h1>Awards</h1>
+    <% awards.forEach(a => { %>
+    <p><a href="/awards/<%= a.id %>"><%= a.title %></a></p>
+    <% }) %>
+    <a href="/">← Back to Home</a>
+  </body>
+</html>

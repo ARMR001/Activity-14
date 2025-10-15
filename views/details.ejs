@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title><%= award.title %></title>
+  </head>
+  <body style="text-align: center; font-family: Arial">
+    <h1><%= award.title %></h1>
+    <p><%= award.description %></p>
+    <h3>Nominees:</h3>
+    <ul style="list-style: none">
+      <% award.nominees.forEach(n => { %>
+      <li><%= n %></li>
+      <% }) %>
+    </ul>
+    <a href="/awards">← Back to Awards</a>
+  </body>
+</html>
